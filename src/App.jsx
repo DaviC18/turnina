@@ -22,7 +22,7 @@ function Blade({ index, total, color, reverse = false }) {
     <div
       className="absolute left-1/2 top-1/2 origin-bottom"
       style={{
-        transform: `translate(-50%, -100%) rotate(${angle}deg) translateY(-80px) rotate(${reverse ? 18 : -18}deg)`,
+        transform: `translate(-50%, -100%) rotate(${angle}deg) translateY(-80px) rotate(${reverse ? -18 : 18}deg)`,
       }}
     >
       <div
@@ -51,7 +51,7 @@ function Rotor({ label, side, borderColor, glowColor, bladeColor, reverse = fals
         width: `${ConversorMedidas.cmParaPx(5)}px`,
         height: `${ConversorMedidas.cmParaPx(5)}px`,
         animationDuration: "10.8s",
-        animationDirection: reverse ? "reverse" : "normal",
+        animationDirection: reverse ? "normal" : "reverse",
         borderColor,
         boxShadow: `0 0 42px ${glowColor}`,
         ...style
@@ -174,29 +174,29 @@ export default function SimulacaoTurbinaLoop() {
 
           <style>{`
             @keyframes jet {
-              0% { transform: translateY(-10%) skewX(-18deg); opacity: 0.25; }
+              0% { transform: translateY(360%) skewX(-18deg); opacity: 0.25; }
               50% { opacity: 1; }
-              100% { transform: translateY(360%) skewX(-18deg); opacity: 0.1; }
+              100% { transform: translateY(10%) skewX(-18deg); opacity: 0.1; }
             }
 
             @keyframes jetGlow {
-              0% { transform: translateY(0) scale(0.9); opacity: 0.2; }
+              0% { transform: translateY(-360px) scale(0.9); opacity: 0.2; }
               50% { opacity: 1; }
-              100% { transform: translateY(360px) scale(1.05); opacity: 0; }
+              100% { transform: translateY(0px) scale(1.05); opacity: 0; }
             }
 
             @keyframes flow {
-              0% { transform: translateY(-10px) translateX(0); opacity: 0; }
+              0% { transform: translateY(620px) translateX(0); opacity: 0; }
               10% { opacity: 1; }
               50% { transform: translateY(280px) translateX(-8px); opacity: 0.8; }
-              100% { transform: translateY(620px) translateX(0); opacity: 0; }
+              100% { transform: translateY(-10px) translateX(0); opacity: 0; }
             }
 
             @keyframes scan {
               0% { transform: translateX(-18%); }
               100% { transform: translateX(18%); }
             }
-          `}</style>
+        `}</style>
         </div>
       </div>
     </div>
