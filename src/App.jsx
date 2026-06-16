@@ -105,7 +105,7 @@ export default function SimulacaoTurbinaLoop() {
         <div className="relative h-[650px] w-[1000px] rounded-[36px] overflow-hidden border border-cyan-500/30 bg-slate-950 shadow-[0_0_90px_rgba(0,255,255,0.12)]">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.06),transparent_70%)]" />
 
-          <div className="absolute left-[28.5%] top-1/2 -translate-y-1/2">
+          <div className="absolute left-[29.1%] top-1/2 -translate-y-1/2">
             <Rotor
               label="A"
               side="RODA A"
@@ -116,7 +116,7 @@ export default function SimulacaoTurbinaLoop() {
             />
           </div>
 
-          <div className="absolute right-[28.5%] top-1/2 -translate-y-1/2">
+          <div className="absolute right-[29.1%] top-1/2 -translate-y-1/2">
             <Rotor
               label="B"
               side="RODA B"
